@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Anmolpreet Singh</title>
+  <meta name="description" content="Anmolpreet Singh, Java backend developer: skills, experience, projects, certificates and contact.">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400..700&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav aria-label="Main">
+  <a href="#skills">Skills</a>
+  <a href="#journey">Journey</a>
+  <a href="#projects">Projects</a>
+  <a href="#certificates">Certificates</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<!-- Intro -->
+<header class="white" id="home">
+  <div class="wrap intro">
+    <img src="me.jpg" alt="Anmolpreet Singh" width="120" height="120">
+    <div>
+      <h1>Hi, I'm Anmolpreet Singh</h1>
+      <p class="role">Java backend developer from Chandigarh</p>
+      <p>I build REST APIs and backend services with Spring Boot. I also spent over two years on production data systems at ZS Associates.</p>
+      <p class="links">
+        <a class="button" href="#contact">Get in touch</a>
+        <a href="#projects">See my projects</a>
+      </p>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<!-- Skills (the list is in script.js) -->
+<section class="black" id="skills">
+  <div class="wrap">
+    <h2>Skills</h2>
+    <dl id="skill-list"></dl>
+  </div>
+</section>
+
+<!-- Journey -->
+<section class="white" id="journey">
+  <div class="wrap">
+    <h2>Journey</h2>
+    <ol class="timeline">
+      <li>
+        <time>Now</time>
+        <div>
+          <h3>Solo Developer</h3>
+          <p>Building real-world projects on my own, from the first idea to the live app.</p>
+          <ul class="built">
+            <li>
+              <b>Mohali Woodworks</b>
+              <span>Estimates and PDF quotes for a furniture shop. Live since December 2026.</span>
+              <span class="links"><a href="https://woodworks-i6jk.onrender.com">Open the app</a> <a href="https://github.com/anmolpreet46/WoodWorks">Code</a></span>
+            </li>
+            <li>
+              <b>LoadLink</b>
+              <span>Freight booking with microservices and Kafka. In progress.</span>
+              <span class="links"><a href="#loadlink">Read more</a></span>
+            </li>
+          </ul>
+        </div>
+      </li>
+      <li>
+        <time>June 2024 to September 2026</time>
+        <div>
+          <h3>ZS Associates</h3>
+          <p>Business Technology Solutions Associate, Gurugram</p>
+          <ul>
+            <li>Changed a Java extraction tool to load only changed records, which cut an 8-hour workflow to 2 hours</li>
+            <li>Built an AWS Glue job in Python to match similar customer records</li>
+            <li>Found and fixed production data issues with SQL in Amazon Athena</li>
+            <li>Built and maintained data pipelines with Informatica and Azkaban</li>
+            <li>Mentored two new team members</li>
+            <li>Received the Rookie Rockstar and Golden Awards</li>
+          </ul>
+        </div>
+      </li>
+      <li>
+        <time>2020 to 2024</time>
+        <div>
+          <h3>B.Tech, Computer Science and Engineering</h3>
+          <p>Chandigarh Group of Colleges, Landran. CGPA 8.5 out of 10.</p>
+        </div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- Projects -->
+<section class="black" id="projects">
+  <div class="wrap">
+    <h2>Projects</h2>
+    <article>
+      <div>
+        <h3>Mohali Woodworks</h3>
+        <p>My father runs a furniture shop. His customers can now choose an item, size and wood, see the price straight away, and download the quote as a PDF.</p>
+        <p class="quiet">Java, Spring Boot, Spring Security, Hibernate, MySQL, JUnit, Docker</p>
+        <p class="links">
+          <a href="https://woodworks-i6jk.onrender.com">Open the app</a>
+          <a href="https://github.com/anmolpreet46/WoodWorks">See the code</a>
+        </p>
+        <p class="quiet">It runs on a free server, so the first load can take up to a minute.</p>
+      </div>
+      <div class="shots gallery">
+        <button class="pic"><img src="app/items.jpg" alt="Choose an item"></button>
+        <button class="pic"><img src="app/cart.jpg" alt="Check the cart"></button>
+        <button class="pic"><img src="app/total.jpg" alt="See the final price"></button>
+        <button class="pic"><img src="app/pdf.jpg" alt="Get the quote as a PDF"></button>
+      </div>
+    </article>
+    <article id="loadlink">
+      <div>
+        <h3>LoadLink</h3>
+        <p>Shippers post loads and transporters bid on them. I'm building it as separate services that talk to each other through Kafka.</p>
+        <p class="quiet">Java, Spring Boot, PostgreSQL, Kafka, Redis, OAuth2, Docker, Kubernetes</p>
+      </div>
+      <p class="quiet">In progress. The code and screenshots will be added here.</p>
+    </article>
+  </div>
+</section>
+
+<!-- Certificates (the list is in script.js) -->
+<section class="white" id="certificates">
+  <div class="wrap">
+    <h2>Certificates</h2>
+    <div class="certs gallery" id="cert-list"></div>
+  </div>
+</section>
+
+</main>
+
+<!-- Contact -->
+<footer class="black" id="contact">
+  <div class="wrap">
+    <div>
+      <p>Open to work</p>
+      <p class="details">
+        <a href="tel:+917889009545">+91 78890 09545</a>
+        <a href="mailto:anmolpreet2018838@gmail.com">anmolpreet2018838@gmail.com</a>
+      </p>
+    </div>
+    <div class="icons">
+      <a href="https://www.linkedin.com/in/anmolpreet46" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a>
+      <a href="https://github.com/anmolpreet46" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 24 24"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a>
+      <a href="https://leetcode.com/u/anmolpreetsingh/" aria-label="LeetCode" title="LeetCode"><svg viewBox="0 0 24 24"><path d="M13.483 0a1.374 1.374 0 0 0-.961.438L7.116 6.226l-3.854 4.126a5.266 5.266 0 0 0-1.209 2.104 5.35 5.35 0 0 0-.125.513 5.527 5.527 0 0 0 .062 2.362 5.83 5.83 0 0 0 .349 1.017 5.938 5.938 0 0 0 1.271 1.818l4.277 4.193.039.038c2.248 2.165 5.852 2.133 8.063-.074l2.396-2.392c.54-.54.54-1.414.003-1.955a1.378 1.378 0 0 0-1.951-.003l-2.396 2.392a3.021 3.021 0 0 1-4.205.038l-.02-.019-4.276-4.193c-.652-.64-.972-1.469-.948-2.263a2.68 2.68 0 0 1 .066-.523 2.545 2.545 0 0 1 .619-1.164L9.13 8.114c1.058-1.134 3.204-1.27 4.43-.278l3.501 2.831c.593.48 1.461.387 1.94-.207a1.384 1.384 0 0 0-.207-1.943l-3.5-2.831c-.8-.647-1.766-1.045-2.774-1.202l2.015-2.158A1.384 1.384 0 0 0 13.483 0zm-2.866 12.815a1.38 1.38 0 0 0-1.38 1.382 1.38 1.38 0 0 0 1.38 1.382H20.79a1.38 1.38 0 0 0 1.38-1.382 1.38 1.38 0 0 0-1.38-1.382z"/></svg></a>
+      <a href="https://x.com/anmolpreet46" aria-label="X" title="X"><svg viewBox="0 0 24 24"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg></a>
+    </div>
+  </div>
+</footer>
+
+<!-- Opens when a picture is clicked -->
+<dialog id="popup" aria-label="Larger picture">
+  <img id="popup-image" alt="">
+  <div>
+    <span id="popup-title"></span>
+    <button id="previous">Previous</button>
+    <button id="next">Next</button>
+    <button id="close">Close</button>
+  </div>
+</dialog>
+
+<script src="script.js"></script>
+</body>
+</html>
