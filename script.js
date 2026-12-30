@@ -4,9 +4,9 @@ const skills = {
   "Backend": ["Spring Boot", "Spring MVC", "Spring Data JPA", "Hibernate", "REST APIs", "Microservices"],
   "Security": ["Spring Security", "JWT", "OAuth2"],
   "Testing": ["JUnit", "Mockito", "MockMvc", "Postman", "Swagger"],
-  "Data": ["MySQL", "PostgreSQL", "Redis", "Kafka", "Spark", "Hive"],
+  "Data": ["MySQL", "PostgreSQL", "MongoDB", "Redis", "Kafka", "Elasticsearch", "Spark", "Hive"],
   "Cloud and tools": ["AWS S3", "AWS Glue", "Amazon Athena", "Docker", "Kubernetes", "GitHub Actions", "Git", "Linux"],
-  "Problem solving": ["400+ DSA problems in Java"]
+  "Problem solving": ["500+ DSA problems in Java", "370+ on LeetCode"]
 };
 
 const skillList = document.getElementById("skill-list");
